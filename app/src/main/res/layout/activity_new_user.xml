@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/fon"
+    android:padding="24dp">
+
+    <EditText
+        android:id="@+id/et_nombre"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Nombre completo" />
+
+    <EditText
+        android:id="@+id/et_usuario"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Usuario" />
+
+    <EditText
+        android:id="@+id/et_password"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Contraseña"
+        android:inputType="textPassword" />
+
+    <TextView
+        android:id="@+id/tv_toggle_password"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="👁"
+        android:textSize="20sp" />
+
+    <EditText
+        android:id="@+id/et_rol"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Rol (doctor, enfermera...)" />
+
+    <Button
+        android:id="@+id/btn_Guardar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:backgroundTint="#DA70D6"
+        android:text="Registrar" />
+
+</LinearLayout>
